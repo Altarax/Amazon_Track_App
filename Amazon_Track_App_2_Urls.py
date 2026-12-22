@@ -2,8 +2,9 @@ import requests
 from bs4 import BeautifulSoup
 import smtplib
 import time
+import os
 
-email_adress = "Altarax@example.invalid"
+email_adress = os.environ.get("EMAIL_ADDRESS") or input("Email address: ").strip()
 
 n = int(input("Number of url you want track (2 max) : "))
 url = {}
